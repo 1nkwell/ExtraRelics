@@ -106,6 +106,10 @@
         </PackageReference>
     </ItemGroup>
 
+    <ItemGroup>
+      <Content Include="images/**/*.png" />
+    </ItemGroup>
+
     <Target Name="CopyToModsFolderOnBuild" AfterTargets="PostBuildEvent">
         <Message Text="Copying .dll and manifest to mods folder." Importance="high"/>
         <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/"/>

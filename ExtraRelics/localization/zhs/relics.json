@@ -1,0 +1,5 @@
+﻿{
+  "EXTRARELICS-SUNDIAL.title": "日晷",
+  "EXTRARELICS-SUNDIAL.flavor": "“古代人类愚昧地执着于时间，他们抬头望向天空，希望能得到永恒的引导。”——佐罗斯",
+  "EXTRARELICS-SUNDIAL.description": "你每洗牌[blue]{ShuffleThreshold}[/blue]次，获得{Energy:energyIcons()}。"
+}

@@ -1,0 +1,5 @@
+{
+  "EXTRARELICS-SUNDIAL.title": "Sundial",
+  "EXTRARELICS-SUNDIAL.flavor": "\"Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent.\" - Zoroth",
+  "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}."
+}

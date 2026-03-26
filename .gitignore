@@ -74,3 +74,7 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# project igonres
+*.sln.DotSettings.user
+*.cs.uid
