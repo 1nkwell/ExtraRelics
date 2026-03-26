@@ -1,13 +1,11 @@
 {
-  "EXTRARELICS-SUNDIAL.title": "Sundial",
-  "EXTRARELICS-SUNDIAL.flavor": "\"Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent.\" - Zoroth",
-  "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}.",
-  
-  "EXTRARELICS-INK_BOTTLE.title": "Ink Bottle",
-  "EXTRARELICS-INK_BOTTLE.flavor": "Once exhausted, appears to refill itself in a different color.",
-  "EXTRARELICS-INK_BOTTLE.description": "Whenever you play [blue]{CardThreshold}[/blue] cards, draw [blue]{Cards}[/blue] card.",
-
-  "EXTRARELICS-CLOCKWORK_SOUVENIR.title": "Clockwork Souvenir",
+  "EXTRARELICS-CLOCKWORK_SOUVENIR.description": "Start each combat with [blue]{ArtifactPower}[/blue] [gold]Artifact[/gold].",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.flavor": "So many intricate gears.",
-  "EXTRARELICS-CLOCKWORK_SOUVENIR.description": "Start each combat with [blue]{ArtifactPower}[/blue] [gold]Artifact[/gold]."
+  "EXTRARELICS-CLOCKWORK_SOUVENIR.title": "Clockwork Souvenir",
+  "EXTRARELICS-INK_BOTTLE.description": "Whenever you play [blue]{CardThreshold}[/blue] cards, draw [blue]{Cards}[/blue] card.",
+  "EXTRARELICS-INK_BOTTLE.flavor": "Once exhausted, appears to refill itself in a different color.",
+  "EXTRARELICS-INK_BOTTLE.title": "Ink Bottle",
+  "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}.",
+  "EXTRARELICS-SUNDIAL.flavor": "\"Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent.\" - Zoroth",
+  "EXTRARELICS-SUNDIAL.title": "Sundial"
 }

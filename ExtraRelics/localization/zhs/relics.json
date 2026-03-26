@@ -1,13 +1,11 @@
 ﻿{
-  "EXTRARELICS-SUNDIAL.title": "日晷",
-  "EXTRARELICS-SUNDIAL.flavor": "“古代人类愚昧地执着于时间，他们抬头望向天空，希望能得到永恒的引导。”——佐罗斯",
-  "EXTRARELICS-SUNDIAL.description": "你每洗牌[blue]{ShuffleThreshold}[/blue]次，获得{Energy:energyIcons()}。",
-
-  "EXTRARELICS-INK_BOTTLE.title": "墨水瓶",
-  "EXTRARELICS-INK_BOTTLE.flavor": "每次用光，都会自动装满一种颜色不同的墨水。",
-  "EXTRARELICS-INK_BOTTLE.description": "你每打出[blue]{CardThreshold}[/blue]张牌，抽[blue]{Cards}[/blue]张牌。",
-
-  "EXTRARELICS-CLOCKWORK_SOUVENIR.title": "齿轮工艺品",
+  "EXTRARELICS-CLOCKWORK_SOUVENIR.description": "每场战斗开始时，获得[blue]{ArtifactPower}[/blue]层[gold]人工制品[/gold]。",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.flavor": "“你看里面齿轮这么多，是不是很精巧。”",
-  "EXTRARELICS-CLOCKWORK_SOUVENIR.description": "每场战斗开始时，获得[blue]{ArtifactPower}[/blue]层[gold]人工制品[/gold]。"
+  "EXTRARELICS-CLOCKWORK_SOUVENIR.title": "齿轮工艺品",
+  "EXTRARELICS-INK_BOTTLE.description": "你每打出[blue]{CardThreshold}[/blue]张牌，抽[blue]{Cards}[/blue]张牌。",
+  "EXTRARELICS-INK_BOTTLE.flavor": "每次用光，都会自动装满一种颜色不同的墨水。",
+  "EXTRARELICS-INK_BOTTLE.title": "墨水瓶",
+  "EXTRARELICS-SUNDIAL.description": "你每洗牌[blue]{ShuffleThreshold}[/blue]次，获得{Energy:energyIcons()}。",
+  "EXTRARELICS-SUNDIAL.flavor": "“古代人类愚昧地执着于时间，他们抬头望向天空，希望能得到永恒的引导。”——佐罗斯",
+  "EXTRARELICS-SUNDIAL.title": "日晷"
 }
