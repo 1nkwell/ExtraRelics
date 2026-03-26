@@ -5,6 +5,9 @@
   "EXTRARELICS-INK_BOTTLE.description": "你每打出[blue]{CardThreshold}[/blue]张牌，抽[blue]{Cards}[/blue]张牌。",
   "EXTRARELICS-INK_BOTTLE.flavor": "每次用光，都会自动装满一种颜色不同的墨水。",
   "EXTRARELICS-INK_BOTTLE.title": "墨水瓶",
+  "EXTRARELICS-ORANGE_PELLETS.description": "你每在同一回合内打出[gold]能力牌[/gold]、[gold]攻击牌[/gold]和[gold]技能牌[/gold]各一张，移除你身上的所有负面效果。",
+  "EXTRARELICS-ORANGE_PELLETS.flavor": "“用塔里各处真菌做出来的药，包治百病！”",
+  "EXTRARELICS-ORANGE_PELLETS.title": "橙色药丸",
   "EXTRARELICS-SUNDIAL.description": "你每洗牌[blue]{ShuffleThreshold}[/blue]次，获得{Energy:energyIcons()}。",
   "EXTRARELICS-SUNDIAL.flavor": "“古代人类愚昧地执着于时间，他们抬头望向天空，希望能得到永恒的引导。”——佐罗斯",
   "EXTRARELICS-SUNDIAL.title": "日晷"

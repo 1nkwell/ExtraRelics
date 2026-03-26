@@ -5,6 +5,9 @@
   "EXTRARELICS-INK_BOTTLE.description": "Whenever you play [blue]{CardThreshold}[/blue] cards, draw [blue]{Cards}[/blue] card.",
   "EXTRARELICS-INK_BOTTLE.flavor": "Once exhausted, appears to refill itself in a different color.",
   "EXTRARELICS-INK_BOTTLE.title": "Ink Bottle",
+  "EXTRARELICS-ORANGE_PELLETS.description": "Whenever you play a [gold]Power[/gold], [gold]Attack[/gold], and [gold]Skill[/gold] in the same turn, remove all of your debuffs.",
+  "EXTRARELICS-ORANGE_PELLETS.flavor": "Made from various fungi found throughout the Spire, they will stave off any affliction.",
+  "EXTRARELICS-ORANGE_PELLETS.title": "Orange Pellets",
   "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}.",
   "EXTRARELICS-SUNDIAL.flavor": "\"Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent.\" - Zoroth",
   "EXTRARELICS-SUNDIAL.title": "Sundial"
