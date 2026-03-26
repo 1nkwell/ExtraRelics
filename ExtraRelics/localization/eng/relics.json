@@ -1,5 +1,9 @@
 {
   "EXTRARELICS-SUNDIAL.title": "Sundial",
   "EXTRARELICS-SUNDIAL.flavor": "\"Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent.\" - Zoroth",
-  "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}."
+  "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}.",
+  
+  "EXTRARELICS-INK_BOTTLE.title": "Ink Bottle",
+  "EXTRARELICS-INK_BOTTLE.flavor": "Once exhausted, appears to refill itself in a different color.",
+  "EXTRARELICS-INK_BOTTLE.description": "Whenever you play [blue]{CardThreshold}[/blue] cards, draw [blue]{Cards}[/blue] card."
 }
