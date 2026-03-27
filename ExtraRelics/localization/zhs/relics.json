@@ -1,4 +1,7 @@
 ﻿{
+  "EXTRARELICS-CALIPERS.description": "在你的回合开始时，不再失去所有[gold]格挡[/gold]，而是失去[blue]{Block:diff()}[/blue]点[gold]格挡[/gold]",
+  "EXTRARELICS-CALIPERS.flavor": "“机械精度正是通向崇高之路。”——建筑师",
+  "EXTRARELICS-CALIPERS.title": "外卡钳",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.description": "每场战斗开始时，获得[blue]{ArtifactPower}[/blue]层[gold]人工制品[/gold]。",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.flavor": "“你看里面齿轮这么多，是不是很精巧。”",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.title": "齿轮工艺品",

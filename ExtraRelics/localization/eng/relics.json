@@ -1,4 +1,7 @@
 {
+  "EXTRARELICS-CALIPERS.description": "At the start of your turn, lose [blue]{Block:diff()}[/blue] [gold]Block[/gold] rather than all of your [gold]Block[/gold].",
+  "EXTRARELICS-CALIPERS.flavor": "\"Mechanical precision leads to greatness\" - The Architect",
+  "EXTRARELICS-CALIPERS.title": "Calipers",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.description": "Start each combat with [blue]{ArtifactPower}[/blue] [gold]Artifact[/gold].",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.flavor": "So many intricate gears.",
   "EXTRARELICS-CLOCKWORK_SOUVENIR.title": "Clockwork Souvenir",
