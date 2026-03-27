@@ -10,5 +10,8 @@
   "EXTRARELICS-ORANGE_PELLETS.title": "Orange Pellets",
   "EXTRARELICS-SUNDIAL.description": "Every [blue]{ShuffleThreshold}[/blue] times you shuffle your draw pile, gain {Energy:energyIcons()}.",
   "EXTRARELICS-SUNDIAL.flavor": "\"Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent.\" - Zoroth",
-  "EXTRARELICS-SUNDIAL.title": "Sundial"
+  "EXTRARELICS-SUNDIAL.title": "Sundial",
+  "EXTRARELICS-THE_SPECIMEN.description": "Whenever an enemy dies, transfer any [gold]Poison[/gold] it has to a random enemy.",
+  "EXTRARELICS-THE_SPECIMEN.flavor": "Fascinating! I found a mutated creature demonstrating astounding toxic properties. Storing a sample for later examination.- Ranwid",
+  "EXTRARELICS-THE_SPECIMEN.title": "The Specimen"
 }

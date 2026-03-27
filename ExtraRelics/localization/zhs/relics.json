@@ -10,5 +10,8 @@
   "EXTRARELICS-ORANGE_PELLETS.title": "橙色药丸",
   "EXTRARELICS-SUNDIAL.description": "你每洗牌[blue]{ShuffleThreshold}[/blue]次，获得{Energy:energyIcons()}。",
   "EXTRARELICS-SUNDIAL.flavor": "“古代人类愚昧地执着于时间，他们抬头望向天空，希望能得到永恒的引导。”——佐罗斯",
-  "EXTRARELICS-SUNDIAL.title": "日晷"
+  "EXTRARELICS-SUNDIAL.title": "日晷",
+  "EXTRARELICS-THE_SPECIMEN.description": "每当有敌人死去时，将其身上的[gold]中毒[/gold]层数移到一名随机敌人身上。",
+  "EXTRARELICS-THE_SPECIMEN.flavor": "“有意思！我发现了一个有着惊人毒性的变异生物，先采集份样本以后再仔细研究吧。”——兰伟德",
+  "EXTRARELICS-THE_SPECIMEN.title": "生物样本"
 }
