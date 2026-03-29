@@ -1,4 +1,7 @@
 {
+  "EXTRARELICS-BLUE_CANDLE.description": "[gold]Unplayable[/gold] [red]Curse[/red] cards can now be played. Whenever you play a [red]Curse[/red], lose [blue]{HpLoss}[/blue] HP and [gold]Exhaust[/gold] it.",
+  "EXTRARELICS-BLUE_CANDLE.flavor": "The flame ignites when shrouded in darkness.",
+  "EXTRARELICS-BLUE_CANDLE.title": "Blue Candle",
   "EXTRARELICS-CALIPERS.description": "At the start of your turn, lose [blue]{Block:diff()}[/blue] [gold]Block[/gold] rather than all of your [gold]Block[/gold].",
   "EXTRARELICS-CALIPERS.flavor": "\"Mechanical precision leads to greatness\" - The Architect",
   "EXTRARELICS-CALIPERS.title": "Calipers",

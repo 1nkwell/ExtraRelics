@@ -1,4 +1,7 @@
 ﻿{
+  "EXTRARELICS-BLUE_CANDLE.description": "可以打出原本[gold]不能被打出[/gold]的[red]诅咒牌[/red]。打出[red]诅咒牌[/red]会让你失去[blue]{HpLoss}[/blue]点生命并将其[gold]消耗[/gold]。",
+  "EXTRARELICS-BLUE_CANDLE.flavor": "当处于黑暗中时，这支蜡烛会自动点燃。",
+  "EXTRARELICS-BLUE_CANDLE.title": "蓝蜡烛",
   "EXTRARELICS-CALIPERS.description": "在你的回合开始时，不再失去所有[gold]格挡[/gold]，而是失去[blue]{Block:diff()}[/blue]点[gold]格挡[/gold]",
   "EXTRARELICS-CALIPERS.flavor": "“机械精度正是通向崇高之路。”——建筑师",
   "EXTRARELICS-CALIPERS.title": "外卡钳",
