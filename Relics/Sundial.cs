@@ -33,7 +33,7 @@ public class Sundial : ExtraRelicModel
         {
             if (!IsActivating)
             {
-                return Shuffles % DynamicVars[nameof(ShuffleThreshold)].IntValue;
+                return ExtraRelics_Shuffles % DynamicVars[nameof(ShuffleThreshold)].IntValue;
             }
 
             return DynamicVars[nameof(ShuffleThreshold)].IntValue;
@@ -56,7 +56,7 @@ public class Sundial : ExtraRelicModel
     private int _shuffles;
 
     [SavedProperty]
-    private int Shuffles
+    private int ExtraRelics_Shuffles
     {
         get => _shuffles;
         set
@@ -76,7 +76,7 @@ public class Sundial : ExtraRelicModel
         else
         {
             int intValue = DynamicVars[nameof(ShuffleThreshold)].IntValue;
-            Status = (Shuffles % intValue == intValue - 1) ? RelicStatus.Active : RelicStatus.Normal;
+            Status = (ExtraRelics_Shuffles % intValue == intValue - 1) ? RelicStatus.Active : RelicStatus.Normal;
         }
 
         InvokeDisplayAmountChanged();
@@ -89,9 +89,9 @@ public class Sundial : ExtraRelicModel
             return;
         }
 
-        Shuffles++;
+        ExtraRelics_Shuffles++;
         int intValue = DynamicVars[nameof(ShuffleThreshold)].IntValue;
-        if (CombatManager.Instance.IsInProgress && Shuffles % intValue == 0)
+        if (CombatManager.Instance.IsInProgress && ExtraRelics_Shuffles % intValue == 0)
         {
             TaskHelper.RunSafely(DoActivateVisuals());
             await PlayerCmd.GainEnergy(DynamicVars.Energy.BaseValue, Owner);

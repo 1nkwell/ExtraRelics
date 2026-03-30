@@ -35,7 +35,7 @@ public class IncenseBurner : ExtraRelicModel
         get
         {
             if (!IsActivating)
-                return TurnCounter % DynamicVars[nameof(TurnThreshold)].IntValue;
+                return ExtraRelics_TurnCounter % DynamicVars[nameof(TurnThreshold)].IntValue;
 
             return DynamicVars[nameof(TurnThreshold)].IntValue;
         }
@@ -57,7 +57,7 @@ public class IncenseBurner : ExtraRelicModel
     private int _turnCounter;
 
     [SavedProperty]
-    private int TurnCounter
+    private int ExtraRelics_TurnCounter
     {
         get => _turnCounter;
         set
@@ -77,7 +77,7 @@ public class IncenseBurner : ExtraRelicModel
         else
         {
             int intValue = DynamicVars[nameof(TurnThreshold)].IntValue;
-            Status = ((TurnCounter % intValue == intValue - 1) ? RelicStatus.Active : RelicStatus.Normal);
+            Status = ((ExtraRelics_TurnCounter % intValue == intValue - 1) ? RelicStatus.Active : RelicStatus.Normal);
         }
 
         InvokeDisplayAmountChanged();
@@ -87,8 +87,8 @@ public class IncenseBurner : ExtraRelicModel
     {
         if (player != Owner) return;
 
-        TurnCounter++;
-        if (TurnCounter % TurnThreshold != 0) return;
+        ExtraRelics_TurnCounter++;
+        if (ExtraRelics_TurnCounter % TurnThreshold != 0) return;
 
         TaskHelper.RunSafely(DoActivateVisuals());
         await PowerCmd.Apply<IntangiblePower>(

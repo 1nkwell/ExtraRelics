@@ -35,7 +35,7 @@ public class InkBottle : ExtraRelicModel
         {
             if (!IsActivating)
             {
-                return CardsPlayed % DynamicVars[nameof(CardThreshold)].IntValue;
+                return ExtraRelics_CardsPlayed % DynamicVars[nameof(CardThreshold)].IntValue;
             }
 
             return DynamicVars[nameof(CardThreshold)].IntValue;
@@ -58,7 +58,7 @@ public class InkBottle : ExtraRelicModel
     private int _cardsPlayed;
 
     [SavedProperty]
-    private int CardsPlayed
+    private int ExtraRelics_CardsPlayed
     {
         get => _cardsPlayed;
         set
@@ -78,7 +78,7 @@ public class InkBottle : ExtraRelicModel
         else
         {
             int intValue = DynamicVars[nameof(CardThreshold)].IntValue;
-            Status = ((CardsPlayed % intValue == intValue - 1) ? RelicStatus.Active : RelicStatus.Normal);
+            Status = ((ExtraRelics_CardsPlayed % intValue == intValue - 1) ? RelicStatus.Active : RelicStatus.Normal);
         }
 
         InvokeDisplayAmountChanged();
@@ -88,10 +88,10 @@ public class InkBottle : ExtraRelicModel
     {
         if (cardPlay.Card.Owner == Owner)
         {
-            CardsPlayed++;
+            ExtraRelics_CardsPlayed++;
             int intValue = DynamicVars[nameof(CardThreshold)].IntValue;
             int drawCount = DynamicVars.Cards.IntValue;
-            if (CombatManager.Instance.IsInProgress && CardsPlayed % intValue == 0)
+            if (CombatManager.Instance.IsInProgress && ExtraRelics_CardsPlayed % intValue == 0)
             {
                 TaskHelper.RunSafely(DoActivateVisuals());
                 await CardPileCmd.Draw(context, drawCount, Owner);

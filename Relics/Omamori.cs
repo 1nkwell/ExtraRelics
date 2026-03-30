@@ -22,31 +22,31 @@ public class Omamori : ExtraRelicModel
 
     public override bool ShowCounter => true;
 
-    public override int DisplayAmount => ChargesRemaining;
+    public override int DisplayAmount => ExtraRelics_Charges;
 
-    private int _chargesRemaining;
+    private int _charges = MaxCharges;
 
     [SavedProperty]
-    private int ChargesRemaining
+    private int ExtraRelics_Charges
     {
-        get => _chargesRemaining;
+        get => _charges;
         set
         {
             AssertMutable();
-            _chargesRemaining = value;
+            _charges = value;
             UpdateStatus();
         }
     }
 
     private void UpdateStatus()
     {
-        Status = ChargesRemaining <= 0 ? RelicStatus.Disabled : RelicStatus.Normal;
+        Status = ExtraRelics_Charges <= 0 ? RelicStatus.Disabled : RelicStatus.Normal;
         InvokeDisplayAmountChanged();
     }
 
     public override async Task AfterCardChangedPiles(CardModel card, PileType oldPileType, AbstractModel? source)
     {
-        if (ChargesRemaining <= 0)
+        if (ExtraRelics_Charges <= 0)
             return;
 
         if (card.Owner != Owner)
@@ -59,7 +59,7 @@ public class Omamori : ExtraRelicModel
             return;
 
         Flash();
-        ChargesRemaining--;
+        ExtraRelics_Charges--;
 
         await CardPileCmd.RemoveFromDeck(card);
     }
