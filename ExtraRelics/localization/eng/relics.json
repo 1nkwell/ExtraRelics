@@ -37,5 +37,8 @@
   "EXTRARELICS-SUNDIAL.title": "Sundial",
   "EXTRARELICS-THE_SPECIMEN.description": "Whenever an enemy dies, transfer any [gold]Poison[/gold] it has to a random enemy.",
   "EXTRARELICS-THE_SPECIMEN.flavor": "Fascinating! I found a mutated creature demonstrating astounding toxic properties. Storing a sample for later examination.- Ranwid",
-  "EXTRARELICS-THE_SPECIMEN.title": "The Specimen"
+  "EXTRARELICS-THE_SPECIMEN.title": "The Specimen",
+  "EXTRARELICS-TORII.description": "Whenever you would receive [blue]5[/blue] or less unblocked attack damage, reduce it to [blue]1[/blue].",
+  "EXTRARELICS-TORII.flavor": "Holding the small Torii, you feel a sense of calm and safety drift through your mind.",
+  "EXTRARELICS-TORII.title": "Torii"
 }
