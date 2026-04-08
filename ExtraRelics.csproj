@@ -76,7 +76,7 @@
             <Publicize>False</Publicize> <!--Allows private/protected field references but may cause errors.-->
         </Reference>
 
-        <PackageReference Include="Alchyr.Sts2.BaseLib" Version="*" PrivateAssets="All"/>
+        <PackageReference Include="Alchyr.Sts2.BaseLib" Version="0.2.7" PrivateAssets="All"/>
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*"/>
         <AdditionalFiles Include="ExtraRelics/localization/**/*.json"/>
     </ItemGroup>
@@ -108,6 +108,12 @@
 
     <ItemGroup>
       <Content Include="images/**/*.png" />
+      <Content Include="LICENSE" />
+      <Content Include="README.md" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="images\cards\" />
     </ItemGroup>
 
     <Target Name="CopyToModsFolderOnBuild" AfterTargets="PostBuildEvent">
